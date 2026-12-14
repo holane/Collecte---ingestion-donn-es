@@ -1,0 +1,60 @@
+# =====================================================================
+#  SECRETS : rien de ce qui suit ne doit JAMAIS arriver sur GitHub
+# =====================================================================
+
+# Variables d'environnement (accès Aiven Kafka + PostgreSQL, mots de passe)
+.env
+.env.*
+*.env
+!.env.example
+!infra/ports.env
+
+# Certificats et clés Aiven (ca.pem, service.cert, service.key…)
+.secrets/
+*.pem
+*.key
+*.cert
+*.crt
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.truststore
+
+# Mots de passe générés et données locales (pg-password…)
+.runtime/
+*password*
+*secret*
+
+# Fichiers de connexion PostgreSQL
+.pgpass
+pgpass.conf
+.pg_service.conf
+
+# Sauvegardes d'éditeur (peuvent contenir une copie de .env)
+*.bak
+*.orig
+*.swp
+*~
+
+# =====================================================================
+#  Environnement Python et fichiers générés
+# =====================================================================
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Journaux (peuvent contenir des URI de connexion)
+*.log
+
+# =====================================================================
+#  Système / éditeur
+# =====================================================================
+.DS_Store
+.vscode/*
+!.vscode/settings.json
+.idea/
