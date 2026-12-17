@@ -1,2 +1,6 @@
 confluent-kafka==2.16.2
 psycopg[binary]==3.2.13
+# S7 (Python 3.9 : dernières versions compatibles, voir docs/S7.md)
+pydantic==2.13.5
+great-expectations==1.8.1
+pandas==2.3.3
